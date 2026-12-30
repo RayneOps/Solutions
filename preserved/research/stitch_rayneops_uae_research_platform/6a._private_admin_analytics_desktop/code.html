@@ -1,0 +1,364 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Private Admin Analytics — RayneOps</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-midnight-navy': '#101A2C',
+        'warm-ivory': '#F7F5F0',
+        'muted-champagne-gold': '#B99A63',
+        'slate-grey': '#697586',
+        'restrained-emerald': '#287A62',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#101A2C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D9E2FC',
+        'light-on-primary-container': '#101A2C',
+        'light-secondary': '#745A2A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEED7',
+        'light-on-secondary-container': '#271900',
+        'light-tertiary': '#287A62',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D8EFE7',
+        'light-on-tertiary-container': '#002117',
+        'light-surface': '#F7F5F0',
+        'light-on-surface': '#101A2C',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F1EC',
+        'light-surface-container': '#EAE8E1',
+        'light-surface-container-high': '#E4E2DD',
+        'light-on-surface-variant': '#535F70',
+        'light-outline': '#697586',
+        'light-outline-variant': '#D7DCE3',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;family=Wix+Madefor+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Private Admin Sidebar -->
+  <aside class="w-60 shrink-0 bg-deep-midnight-navy text-pure-white min-h-[1024px] flex flex-col justify-between p-5 border-r border-light-outline-variant" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="flex flex-col gap-8">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-sm bg-muted-champagne-gold inline-block" aria-hidden="true"></span>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-pure-white">RayneOps</span>
+        </div>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm px-2 py-0.5 rounded bg-muted-champagne-gold text-deep-midnight-navy">Admin</span>
+      </div>
+
+      <nav aria-label="Admin navigation" class="flex flex-col gap-1.5">
+        <a href="#overview" class="flex items-center gap-3 px-3 py-2.5 rounded bg-light-on-primary-container/50 text-pure-white">
+          <span class="material-symbols-outlined text-title-md text-muted-champagne-gold" aria-hidden="true">dashboard</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Overview</span>
+        </a>
+        <a href="#analytics" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-primary-container hover:bg-light-on-primary-container/30">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">monitoring</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Website Analytics</span>
+        </a>
+        <a href="#research" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-primary-container hover:bg-light-on-primary-container/30">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">assignment</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Research Responses</span>
+        </a>
+        <a href="#beta" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-primary-container hover:bg-light-on-primary-container/30">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Beta Applications</span>
+        </a>
+        <a href="#guide-analytics" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-primary-container hover:bg-light-on-primary-container/30">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">smart_toy</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">AI Guide Analytics</span>
+        </a>
+        <a href="#campaigns" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-primary-container hover:bg-light-on-primary-container/30">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">campaign</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Campaigns &amp; Referrals</span>
+        </a>
+        <a href="#settings" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-primary-container hover:bg-light-on-primary-container/30">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Settings</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="pt-4 border-t border-light-outline/30 flex flex-col gap-1">
+      <span data-design-text-token="label-md" class="font-label text-label-md text-pure-white">Usman (Founder)</span>
+      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary-container">Private Workspace</span>
+    </div>
+  </aside>
+
+  <!-- Main Dashboard Area -->
+  <div class="flex-1 flex flex-col min-w-0">
+    <!-- Top Bar with Demo Data Disclosure & Date Filters -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-8 py-4 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Campaign &amp; Research Overview</h1>
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm whitespace-nowrap shrink-0">
+          Sample Demo Data
+        </span>
+      </div>
+
+      <div class="flex items-center gap-2" role="group" aria-label="Date range filter">
+        <button type="button" class="filter-pill px-3.5 py-1.5 rounded border border-light-outline-variant bg-light-surface text-label-md font-label text-light-on-surface-variant">Today</button>
+        <button type="button" class="filter-pill px-3.5 py-1.5 rounded border border-light-outline-variant bg-light-surface text-label-md font-label text-light-on-surface-variant">Last 7 days</button>
+        <button type="button" class="filter-pill px-3.5 py-1.5 rounded border border-deep-midnight-navy bg-light-primary text-label-md font-label text-light-on-primary">Last 30 days</button>
+        <button type="button" class="filter-pill px-3.5 py-1.5 rounded border border-light-outline-variant bg-light-surface text-label-md font-label text-light-on-surface-variant">Custom range</button>
+      </div>
+    </header>
+
+    <main class="p-8 flex flex-col gap-8">
+      <!-- 6 Overview KPI Cards (Demo Data) -->
+      <section id="overview" class="grid grid-cols-6 gap-4">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-1">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Total visitors (Demo)</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">1,420</span>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-1">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Research submissions</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">48</span>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-1">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Beta applications</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">19</span>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-1">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">AI Guide chats</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">164</span>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-1">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Completion rate</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-tertiary tabular-nums">64.8%</span>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-1">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Referral conversions</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">11</span>
+        </article>
+      </section>
+
+      <!-- Charts Row: Acquisition, Activity, Funnel, Trends, AI Guide -->
+      <section id="analytics" class="grid grid-cols-12 gap-6">
+        <div class="col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+          <div class="flex items-center justify-between">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Visitor acquisition by source</h2>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Demo</span>
+          </div>
+          <div class="flex flex-col gap-3">
+            <div class="flex flex-col gap-1"><div class="flex justify-between text-body-sm"><span>LinkedIn Outreach</span><span class="tabular-nums">44%</span></div><div class="h-2 rounded-full bg-light-surface-container"><div class="h-2 rounded-full bg-light-primary w-[44%]"></div></div></div>
+            <div class="flex flex-col gap-1"><div class="flex justify-between text-body-sm"><span>Direct &amp; Founder Network</span><span class="tabular-nums">28%</span></div><div class="h-2 rounded-full bg-light-surface-container"><div class="h-2 rounded-full bg-muted-champagne-gold w-[28%]"></div></div></div>
+            <div class="flex flex-col gap-1"><div class="flex justify-between text-body-sm"><span>Partner Referrals</span><span class="tabular-nums">18%</span></div><div class="h-2 rounded-full bg-light-surface-container"><div class="h-2 rounded-full bg-light-tertiary w-[18%]"></div></div></div>
+            <div class="flex flex-col gap-1"><div class="flex justify-between text-body-sm"><span>Organic Search</span><span class="tabular-nums">10%</span></div><div class="h-2 rounded-full bg-light-surface-container"><div class="h-2 rounded-full bg-slate-grey w-[10%]"></div></div></div>
+          </div>
+        </div>
+
+        <div class="col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+          <div class="flex items-center justify-between">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Daily visitor activity</h2>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Demo</span>
+          </div>
+          <div class="flex items-end justify-between gap-2 h-36 pt-4">
+            <div class="flex-1 bg-light-primary/30 rounded-t h-[42%]"></div>
+            <div class="flex-1 bg-light-primary/50 rounded-t h-[58%]"></div>
+            <div class="flex-1 bg-light-primary/70 rounded-t h-[74%]"></div>
+            <div class="flex-1 bg-light-primary/60 rounded-t h-[65%]"></div>
+            <div class="flex-1 bg-light-primary rounded-t h-[92%]"></div>
+            <div class="flex-1 bg-light-primary/80 rounded-t h-[80%]"></div>
+            <div class="flex-1 bg-light-tertiary rounded-t h-[86%]"></div>
+          </div>
+          <div class="flex justify-between text-label-sm font-label text-light-on-surface-variant">
+            <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+          </div>
+        </div>
+
+        <div class="col-span-3 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Research funnel</h2>
+          <div class="flex flex-col gap-3">
+            <div class="p-3 rounded bg-light-surface-container-low flex justify-between text-body-sm"><span>Landing visits</span><strong class="tabular-nums">1,420</strong></div>
+            <div class="p-3 rounded bg-light-surface-container-low flex justify-between text-body-sm"><span>Form started</span><strong class="tabular-nums">74</strong></div>
+            <div class="p-3 rounded bg-light-tertiary-container flex justify-between text-body-sm text-light-on-tertiary-container"><span>Completed</span><strong class="tabular-nums">48</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tables + Application Review Panel -->
+      <section id="beta" class="grid grid-cols-12 gap-6 items-start">
+        <!-- Tables Column -->
+        <div class="col-span-8 flex flex-col gap-6">
+          <!-- Recent Beta Applications Table -->
+          <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+            <div class="px-5 py-4 border-b border-light-outline-variant flex items-center justify-between">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Recent Beta Applications (Demo)</h2>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Click a row to review</span>
+            </div>
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th class="px-4 py-3 font-label text-label-md text-light-on-surface-variant">Agency</th>
+                  <th class="px-4 py-3 font-label text-label-md text-light-on-surface-variant">Team Size</th>
+                  <th class="px-4 py-3 font-label text-label-md text-light-on-surface-variant">City</th>
+                  <th class="px-4 py-3 font-label text-label-md text-light-on-surface-variant">Status</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr class="hover:bg-light-surface-container-low/60 cursor-pointer">
+                  <td class="px-4 py-3.5 font-body text-body-md">Al Noor Crest Realty (Demo)</td>
+                  <td class="px-4 py-3.5 font-body text-body-md tabular-nums">18</td>
+                  <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface-variant">Dubai</td>
+                  <td class="px-4 py-3.5"><span class="px-2.5 py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm">Accepted</span></td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low/60 cursor-pointer">
+                  <td class="px-4 py-3.5 font-body text-body-md">Saadiyat Horizon Brokers (Demo)</td>
+                  <td class="px-4 py-3.5 font-body text-body-md tabular-nums">9</td>
+                  <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface-variant">Abu Dhabi</td>
+                  <td class="px-4 py-3.5"><span class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Under review</span></td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low/60 cursor-pointer">
+                  <td class="px-4 py-3.5 font-body text-body-md">Palm Grove Advisory (Demo)</td>
+                  <td class="px-4 py-3.5 font-body text-body-md tabular-nums">24</td>
+                  <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface-variant">Dubai</td>
+                  <td class="px-4 py-3.5"><span class="px-2.5 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">New</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Recent Research Submissions & Campaign Performance -->
+          <div class="grid grid-cols-2 gap-6">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-3">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Recent Research Submissions</h3>
+              <ul class="divide-y divide-light-outline-variant text-body-sm">
+                <li class="py-2.5 flex justify-between"><span>Creek View Properties (Demo)</span><span class="text-light-on-surface-variant">Dubai</span></li>
+                <li class="py-2.5 flex justify-between"><span>Yas Island Leasing (Demo)</span><span class="text-light-on-surface-variant">Abu Dhabi</span></li>
+                <li class="py-2.5 flex justify-between"><span>Marina Gate Homes (Demo)</span><span class="text-light-on-surface-variant">Dubai</span></li>
+              </ul>
+            </div>
+
+            <div id="campaigns" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-3">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Campaign &amp; Referral Activity</h3>
+              <ul class="divide-y divide-light-outline-variant text-body-sm">
+                <li class="py-2.5 flex justify-between"><span>LinkedIn Founder Post</span><span class="tabular-nums font-semibold">26 responses</span></li>
+                <li class="py-2.5 flex justify-between"><span>Peer Agency Referrals</span><span class="tabular-nums font-semibold">11 responses</span></li>
+                <li class="py-2.5 flex justify-between"><span>AI Guide Assisted</span><span class="tabular-nums font-semibold">164 chats</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Application Review Panel -->
+        <aside class="col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-5">
+          <div class="flex items-center justify-between border-b border-light-outline-variant pb-4">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase">Application Review</span>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Saadiyat Horizon Brokers</h2>
+            </div>
+            <span id="review-status-pill" class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Under review</span>
+          </div>
+
+          <dl class="flex flex-col gap-3 text-body-sm">
+            <div class="flex justify-between"><dt class="text-light-on-surface-variant">Applicant</dt><dd class="font-medium">Tariq Al Mansoori (Demo)</dd></div>
+            <div class="flex justify-between"><dt class="text-light-on-surface-variant">Role</dt><dd>Managing Partner</dd></div>
+            <div class="flex justify-between"><dt class="text-light-on-surface-variant">Team Size</dt><dd class="tabular-nums">9 agents</dd></div>
+            <div class="flex justify-between"><dt class="text-light-on-surface-variant">Feedback Commitment</dt><dd>Bi-weekly 20m</dd></div>
+          </dl>
+
+          <div class="p-3.5 rounded bg-light-surface-container-low flex flex-col gap-1">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Main operational challenge</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+              Coordinating after-hours WhatsApp enquiries from international buyers across 9 leasing and sales agents.
+            </p>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Update application status</span>
+            <select id="status-select" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-md">
+              <option>New</option>
+              <option selected>Under review</option>
+              <option>Accepted</option>
+              <option>Waitlisted</option>
+              <option>Rejected</option>
+            </select>
+          </label>
+        </aside>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    document.getElementById('status-select').addEventListener('change', function () {
+      var pill = document.getElementById('review-status-pill');
+      pill.textContent = this.value;
+    });
+  </script>
+
+
+</body></html>

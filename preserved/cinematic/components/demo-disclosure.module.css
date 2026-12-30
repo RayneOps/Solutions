@@ -1,0 +1,40 @@
+.bar {
+  background: #121626;
+  color: #e0e4f2;
+  font: 400 .8125rem/1.45 system-ui, sans-serif;
+  border-bottom: 1px solid #41465c;
+}
+
+.inner {
+  width: min(100% - 2rem, 1280px);
+  min-height: 42px;
+  margin-inline: auto;
+  padding-block: .4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: 1.2rem;
+  row-gap: .15rem;
+}
+
+.bar a {
+  color: #c5ceff;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  font-weight: 600;
+}
+
+.bar a svg {
+  display: inline-block;
+  vertical-align: -.18em;
+}
+
+.bar a:hover {
+  color: white;
+}
+
+.bar a:focus-visible {
+  outline: 2px solid #c5ceff;
+  outline-offset: 3px;
+}

@@ -1,0 +1,458 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RayneOps — UAE Real Estate Research &amp; Founding Partners</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-midnight-navy': '#101A2C',
+        'warm-ivory': '#F7F5F0',
+        'muted-champagne-gold': '#B99A63',
+        'slate-grey': '#697586',
+        'restrained-emerald': '#287A62',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#101A2C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D9E2FC',
+        'light-on-primary-container': '#101A2C',
+        'light-secondary': '#745A2A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEED7',
+        'light-on-secondary-container': '#271900',
+        'light-tertiary': '#287A62',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D8EFE7',
+        'light-on-tertiary-container': '#002117',
+        'light-surface': '#F7F5F0',
+        'light-on-surface': '#101A2C',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F1EC',
+        'light-surface-container': '#EAE8E1',
+        'light-surface-container-high': '#E4E2DD',
+        'light-on-surface-variant': '#535F70',
+        'light-outline': '#697586',
+        'light-outline-variant': '#D7DCE3',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;family=Wix+Madefor+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Public Navigation -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-6">
+      <a href="#" class="flex items-center gap-2.5 text-light-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-champagne-gold rounded">
+        <span class="w-2.5 h-2.5 rounded-sm bg-muted-champagne-gold inline-block" aria-hidden="true"></span>
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface tracking-tight">RayneOps</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="flex items-center gap-7">
+        <a href="#initiative" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Initiative</a>
+        <a href="#founder" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Meet the Founder</a>
+        <a href="#platform" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">The Platform</a>
+        <a href="#timeline" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Timeline</a>
+        <a href="#join" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Join the Research</a>
+      </nav>
+
+      <!-- COMPONENT: button-primary -->
+      <a href="#join" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-deep-midnight-navy/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-champagne-gold transition-colors duration-state-change ease-state-change">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Participate in Research</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-gutter-lg pt-16 pb-section-lg">
+      <div class="grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-6 flex flex-col gap-6">
+          <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant">
+            <span class="w-2 h-2 rounded-full bg-restrained-emerald" aria-hidden="true"></span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">UAE Real Estate Research Initiative</span>
+          </div>
+
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface text-balance">
+            Building a Smarter Future for Real Estate Operations.
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            We&#39;re developing an AI-powered real estate management platform, and we want to understand the people and businesses shaping the UAE property industry.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <!-- COMPONENT: button-with-icon -->
+            <a href="#join" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-light-primary text-light-on-primary hover:bg-deep-midnight-navy/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-champagne-gold transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Share Your Experience</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#founder" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-champagne-gold transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Meet the Founder</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-span-6">
+          <figure class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBW6i4NPT0mRHYsbmsvpEzpSRryK8usOfanECfsdO0HdPPclEljGNGm605NHBn1UUzgR_IKdI8bql5f6BcwJruU9Fj3ezMTueGG-gG_F8zfLqfBGt1hD_8KOkwWtYJtT5RK1XDdadB6b2LhMYMzPh8tIwwalElGjHHoSH0WJlx7G4gFb-vtUqfg0TtI3qAhjJ6gXVg3j2scn-OYL9h2-xu9NKAb-wrkvL5Y6na9fA10trvHDNy_5SHOWTd1ocKicXsZYA" alt="Contemporary Dubai architectural towers bathed in warm morning light" class="w-full h-[480px] object-cover">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Initiative Introduction -->
+    <section id="initiative" class="border-t border-light-outline-variant bg-light-surface-container-lowest py-section-lg">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-5">
+          <figure class="rounded-lg overflow-hidden border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBY_cXllravHFtW4MmG2TuBJ8DrwhWK7nyXwOE4z8lK8AzIRRNzUSyHNnw13u6CitPf-3rE3z4I7BnOGcF0Zi28xcdlR1Rj257Pc07CWWgDsmaThNPOexfOAu3W4_ELofIB76HDtMfAEjZFcznbOivavPmmP19Cnb5XXu1x1gV0QpEBssycvURsHae15-sARM-qjia46p6t0qGkhwf626648zaDJFOkuSx1PWYqLXNmVROGMWagBLJC00zE0NFljdU" alt="Modern Dubai real estate brokerage meeting room" class="w-full h-[360px] object-cover">
+          </figure>
+        </div>
+        <div class="col-span-7 flex flex-col gap-5">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase">Why Research First</span>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md text-light-on-surface text-balance">
+            Listening to UAE agencies before finalising a single workflow.
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            Too many software tools are designed far from the realities of brokerage desks, WhatsApp enquiry queues, and viewing schedules. RayneOps is engaging brokers, agency directors, and operations leads across Dubai, Abu Dhabi, and the wider UAE before locking in our core platform.
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            This is a genuine early-stage research and founding-partner initiative. Every response directly informs how we design enquiry routing, lead follow-ups, and agency coordination.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Operational Challenges (Four Research Areas) -->
+    <section class="border-t border-light-outline-variant py-section-lg">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-12">
+        <div class="max-w-2xl flex flex-col gap-3">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase">Research Focus Areas</span>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md text-light-on-surface text-balance">
+            Four operational areas we are studying with UAE teams.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+            <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">forum</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Property enquiries</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              How inbound buyer and tenant messages arrive across property portals, WhatsApp, and direct calls—and where response speed breaks down.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+            <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">person_search</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Lead management</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              How prospects are qualified, assigned to brokers, and followed up over multi-week decision cycles without slipping through spreadsheets.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+            <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">groups</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Agent coordination</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              How managers maintain visibility into viewings, listing updates, and handoffs across busy sales and leasing teams.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+            <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">assignment</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Administrative operations</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Where repetitive paperwork, listing data entry, and internal reporting pull experienced staff away from client relationships.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Platform Introduction (Planned Capabilities) -->
+    <section id="platform" class="border-t border-light-outline-variant bg-deep-midnight-navy text-light-on-primary py-section-lg">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-12">
+        <div class="flex items-end justify-between gap-6">
+          <div class="max-w-2xl flex flex-col gap-3">
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="self-start inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Planned Platform Capabilities</span>
+            </span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md text-pure-white text-balance">
+              Three AI assistants currently in research and design.
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary-container max-w-md">
+            These capabilities are planned concepts under active validation with UAE real estate professionals—not commercially launched products.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="h-full rounded-md border border-light-outline/40 bg-light-on-primary-container/40 p-7 flex flex-col justify-between gap-6">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-3">
+                <span class="material-symbols-outlined text-headline-md text-muted-champagne-gold" aria-hidden="true">support_agent</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-0.5 rounded-full border border-muted-champagne-gold/50 text-muted-champagne-gold">Planned</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-pure-white">AI Receptionist</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary-container">
+                Intended to acknowledge incoming property enquiries promptly, gather key buyer or tenant requirements, and route context to the right broker.
+              </p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-md border border-light-outline/40 bg-light-on-primary-container/40 p-7 flex flex-col justify-between gap-6">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-3">
+                <span class="material-symbols-outlined text-headline-md text-muted-champagne-gold" aria-hidden="true">trending_up</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-0.5 rounded-full border border-muted-champagne-gold/50 text-muted-champagne-gold">Planned</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-pure-white">AI Sales Assistant</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary-container">
+                Designed to help agents prepare viewing briefs, draft follow-up notes, and keep lead records updated without manual data entry.
+              </p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-md border border-light-outline/40 bg-light-on-primary-container/40 p-7 flex flex-col justify-between gap-6">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-3">
+                <span class="material-symbols-outlined text-headline-md text-muted-champagne-gold" aria-hidden="true">hub</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-0.5 rounded-full border border-muted-champagne-gold/50 text-muted-champagne-gold">Planned</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-pure-white">AI Operations Assistant</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary-container">
+                Envisioned to support agency leads with structured operational summaries, listing consistency checks, and team coordination workflows.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet the Founder -->
+    <section id="founder" class="border-t border-light-outline-variant py-section-lg">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-5">
+          <figure class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOIFSeYSQfbFEGVEtCmHo7oFQzQzf9EdsAAx6vdWnAZadmjgwqsOyfPswUFRhYChJ2Jnf390j2G05rPF-WLCcJdr0noKmo21aTV0bxzRMdbMjPtGKah7pKENJoi_yMzXX-lz7lwhXkhUwcBr87ED4aps91uVbvlv2ldbv5OtZd1u2q_BzVj0yo7wzji1yNDXwkKIHirt53BngdEQDUQlt_YUdpTCRDKjLkRWO-ubB27lGY0FRjF-ioVMjSvi9eQ1HQ" alt="Usman, Nigerian Mechatronics Engineering student and founder of RayneOps" class="w-full h-[460px] object-cover object-top">
+            <figcaption class="px-5 py-3.5 border-t border-light-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Usman</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Founder, RayneOps · Mechatronics Engineering</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="col-span-7 flex flex-col gap-5">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase">Meet the Founder</span>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md text-light-on-surface text-balance">
+            Built from engineering curiosity and respect for real-world operations.
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            I&#39;m Usman, a young Nigerian Mechatronics Engineering student and AI enthusiast. Mechatronics taught me how hardware, software, and human workflows must work together as one coherent system—and that good engineering starts with observing how people actually work.
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            I started RayneOps to collaborate directly with UAE real estate professionals. Rather than guessing from afar, I want to learn from your agency&#39;s daily realities and build tools that genuinely earn their place in your workflow.
+          </p>
+          <div class="pt-2">
+            <a href="../founder-story-desktop/FounderStoryDesktop.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Read Usman&#39;s Full Story</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Participation Process & Timeline -->
+    <section id="timeline" class="border-t border-light-outline-variant bg-light-surface-container-lowest py-section-lg">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl">
+        <div class="col-span-6 flex flex-col gap-6">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase">How to Participate</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+            Three straightforward steps to contribute.
+          </h2>
+          <div class="flex flex-col gap-4">
+            <div class="p-5 rounded-md border border-light-outline-variant bg-light-surface flex items-start gap-4">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-1 rounded bg-light-primary text-light-on-primary tabular-nums">1</span>
+              <div class="flex flex-col gap-1">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Share your experience</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Complete our 5-minute research questionnaire on how your agency manages enquiries and operations.</p>
+              </div>
+            </div>
+            <div class="p-5 rounded-md border border-light-outline-variant bg-light-surface flex items-start gap-4">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-1 rounded bg-light-primary text-light-on-primary tabular-nums">2</span>
+              <div class="flex flex-col gap-1">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Help shape the platform</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Optional short follow-up conversations to test early workflows against real UAE brokerage scenarios.</p>
+              </div>
+            </div>
+            <div class="p-5 rounded-md border border-light-outline-variant bg-light-surface flex items-start gap-4">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-1 rounded bg-light-primary text-light-on-primary tabular-nums">3</span>
+              <div class="flex flex-col gap-1">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Apply for founding beta access</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Selected agencies receive complimentary beta access under the published programme conditions.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-span-6 flex flex-col gap-6">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase">Roadmap &amp; Milestones</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+            Initiative Timeline
+          </h2>
+          <div class="border-l-2 border-light-outline-variant pl-6 flex flex-col gap-8">
+            <div class="flex flex-col gap-1">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary tabular-nums">DECEMBER 2026</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Research and engagement</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Collecting structured insights from UAE agencies, brokers, and operations managers.</p>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary tabular-nums">JANUARY 1, 2027</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Planned platform launch</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Initial release of the RayneOps platform shaped by December research findings.</p>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">JANUARY–FEBRUARY 2027</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Founding beta and product validation</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Hands-on onboarding and validation with selected founding partner agencies.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founding Partners & Referral CTA -->
+    <section id="join" class="border-t border-light-outline-variant py-section-lg">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-lg items-stretch">
+        <div class="col-span-7 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-10 flex flex-col justify-between gap-6">
+          <div class="flex flex-col gap-4">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary uppercase">Founding Partners Programme</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+              Complimentary beta access for selected UAE agencies.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Agencies selected as Founding Partners will receive complimentary beta access during the January–February 2027 validation window under the published programme conditions, alongside direct collaboration with the founder.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="../research-questionnaire-desktop/ResearchQuestionnaireDesktop.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-light-primary text-light-on-primary hover:bg-deep-midnight-navy/90 transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Contribute to Research</span>
+            </a>
+            <a href="../beta-application-desktop/BetaApplicationDesktop.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Apply for Founding Beta</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-span-5 rounded-lg border border-light-outline-variant bg-light-surface-container-low p-10 flex flex-col justify-between gap-6">
+          <div class="flex flex-col gap-3">
+            <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">share</span>
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">
+              Know someone in UAE real estate? Invite them to contribute.
+            </h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Referrals from trusted brokers, agency owners, and operations leads help ensure the research reflects the full breadth of the UAE market.
+            </p>
+          </div>
+          <button type="button" onclick="navigator.clipboard &amp;&amp; navigator.clipboard.writeText(window.location.href); this.querySelector(&#39;span[data-design-text-token]&#39;).textContent=&#39;Invitation Link Copied&#39;;" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="self-start inline-flex items-center justify-center gap-2 px-5 py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Copy Research Invitation Link</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Public Footer -->
+  <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest py-12">
+    <div class="max-w-7xl mx-auto px-gutter-lg flex flex-wrap items-center justify-between gap-6">
+      <div class="flex flex-col gap-1">
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">RayneOps</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Founder-led UAE Real Estate Research Initiative · Contact: research@rayneops.com</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="#" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">LinkedIn</a>
+        <a href="#" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">X (Twitter)</a>
+        <a href="#" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Privacy &amp; Research Ethics</a>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body></html>

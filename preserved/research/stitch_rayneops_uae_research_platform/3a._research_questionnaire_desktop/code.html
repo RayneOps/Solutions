@@ -1,0 +1,486 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Questionnaire — RayneOps</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-midnight-navy': '#101A2C',
+        'warm-ivory': '#F7F5F0',
+        'muted-champagne-gold': '#B99A63',
+        'slate-grey': '#697586',
+        'restrained-emerald': '#287A62',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#101A2C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D9E2FC',
+        'light-on-primary-container': '#101A2C',
+        'light-secondary': '#745A2A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEED7',
+        'light-on-secondary-container': '#271900',
+        'light-tertiary': '#287A62',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D8EFE7',
+        'light-on-tertiary-container': '#002117',
+        'light-surface': '#F7F5F0',
+        'light-on-surface': '#101A2C',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F1EC',
+        'light-surface-container': '#EAE8E1',
+        'light-surface-container-high': '#E4E2DD',
+        'light-on-surface-variant': '#535F70',
+        'light-outline': '#697586',
+        'light-outline-variant': '#D7DCE3',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;family=Wix+Madefor+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Task Flow Header -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-5xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-6">
+      <a href="../landing-desktop/LandingDesktop.html" class="inline-flex items-center gap-2 text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Back to RayneOps</span>
+      </a>
+      <div class="flex items-center gap-2.5">
+        <span class="w-2.5 h-2.5 rounded-sm bg-muted-champagne-gold inline-block" aria-hidden="true"></span>
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">UAE Real Estate Research</span>
+      </div>
+      <button type="button" id="save-resume-btn" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center gap-2 px-4 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change whitespace-nowrap shrink-0">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Save &amp; Resume Later</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-3xl w-full mx-auto px-gutter-lg py-12 flex flex-col gap-8">
+    <!-- Save confirmation banner -->
+    <div id="save-banner" class="hidden rounded-md border border-restrained-emerald/40 bg-light-tertiary-container px-5 py-3.5 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5">
+        <span class="material-symbols-outlined text-title-md text-light-on-tertiary-container" aria-hidden="true">check_circle</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-tertiary-container">Progress saved locally. You can return anytime on this browser to continue.</span>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;save-banner&#39;).classList.add(&#39;hidden&#39;)" class="text-light-on-tertiary-container">
+        <span class="material-symbols-outlined text-title-md">close</span>
+      </button>
+    </div>
+
+    <!-- Step Progress Indicator -->
+    <section aria-label="Questionnaire progress" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+      <div class="flex items-center justify-between">
+        <span id="step-counter" data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tabular-nums">Step 1 of 5 · About Your Business</span>
+        <span id="step-pct" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">20% Complete</span>
+      </div>
+      <div class="grid grid-cols-5 gap-2">
+        <div data-step-bar="1" class="h-1.5 rounded-full bg-light-primary"></div>
+        <div data-step-bar="2" class="h-1.5 rounded-full bg-light-surface-container"></div>
+        <div data-step-bar="3" class="h-1.5 rounded-full bg-light-surface-container"></div>
+        <div data-step-bar="4" class="h-1.5 rounded-full bg-light-surface-container"></div>
+        <div data-step-bar="5" class="h-1.5 rounded-full bg-light-surface-container"></div>
+      </div>
+      <div class="grid grid-cols-5 gap-2 text-center">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">1. Business</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">2. Operations</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">3. Challenges</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">4. AI Readiness</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">5. Participation</span>
+      </div>
+    </section>
+
+    <!-- Multi-Step Form Card -->
+    <form id="research-form" novalidate class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-8 flex flex-col gap-8">
+      <!-- Validation alert -->
+      <div id="form-error" role="alert" class="hidden rounded border border-light-error/40 bg-light-error-container px-4 py-3 flex items-center gap-2.5">
+        <span class="material-symbols-outlined text-title-md text-light-on-error-container" aria-hidden="true">error</span>
+        <span id="form-error-text" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-error-container">Please complete the required fields in this step before continuing.</span>
+      </div>
+
+      <!-- STEP 1: About your business -->
+      <div data-step="1" class="flex flex-col gap-6">
+        <div class="flex flex-col gap-1.5 border-b border-light-outline-variant pb-4">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">About your business</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Help us understand your agency profile and role in the UAE property market.</p>
+        </div>
+
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Agency name <span class="text-light-error">*</span></span>
+          <input type="text" name="agencyName" required placeholder="e.g., Marina Horizon Properties" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-deep-midnight-navy focus:ring-1 focus:ring-deep-midnight-navy">
+        </label>
+
+        <div class="grid grid-cols-2 gap-5">
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Country and city <span class="text-light-error">*</span></span>
+            <input type="text" name="city" required placeholder="e.g., Dubai, UAE" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-deep-midnight-navy focus:ring-1 focus:ring-deep-midnight-navy">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Business website</span>
+            <input type="url" name="website" placeholder="https://youragency.ae" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-deep-midnight-navy focus:ring-1 focus:ring-deep-midnight-navy">
+          </label>
+        </div>
+
+        <div class="grid grid-cols-2 gap-5">
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Respondent role <span class="text-light-error">*</span></span>
+            <select name="role" required class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-deep-midnight-navy focus:ring-1 focus:ring-deep-midnight-navy">
+              <option value>Select your role</option>
+              <option>Founder / Managing Director</option>
+              <option>Operations Manager</option>
+              <option>Sales / Leasing Manager</option>
+              <option>Senior Property Consultant</option>
+              <option>Marketing / Lead Coordinator</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Agency size <span class="text-light-error">*</span></span>
+            <select name="agencySize" required class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-deep-midnight-navy focus:ring-1 focus:ring-deep-midnight-navy">
+              <option value>Select team size</option>
+              <option>1–5 team members</option>
+              <option>6–15 team members</option>
+              <option>16–40 team members</option>
+              <option>41+ team members</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <!-- STEP 2: Current operations -->
+      <div data-step="2" class="hidden flex flex-col gap-6">
+        <div class="flex flex-col gap-1.5 border-b border-light-outline-variant pb-4">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Current operations</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Tell us how property enquiries, tools, and lead follow-ups work today.</p>
+        </div>
+
+        <fieldset class="flex flex-col gap-2.5">
+          <legend data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">How do most enquiries arrive? (Select all that apply)</legend>
+          <div class="grid grid-cols-2 gap-3 pt-1">
+            <label class="flex items-center gap-2.5 p-3 rounded border border-light-outline-variant cursor-pointer hover:bg-light-surface-container-low"><input type="checkbox" class="rounded text-light-primary"><span data-design-text-token="body-md" class="font-body text-body-md">Property portals (Bayut, Property Finder)</span></label>
+            <label class="flex items-center gap-2.5 p-3 rounded border border-light-outline-variant cursor-pointer hover:bg-light-surface-container-low"><input type="checkbox" class="rounded text-light-primary"><span data-design-text-token="body-md" class="font-body text-body-md">WhatsApp Business</span></label>
+            <label class="flex items-center gap-2.5 p-3 rounded border border-light-outline-variant cursor-pointer hover:bg-light-surface-container-low"><input type="checkbox" class="rounded text-light-primary"><span data-design-text-token="body-md" class="font-body text-body-md">Direct phone calls</span></label>
+            <label class="flex items-center gap-2.5 p-3 rounded border border-light-outline-variant cursor-pointer hover:bg-light-surface-container-low"><input type="checkbox" class="rounded text-light-primary"><span data-design-text-token="body-md" class="font-body text-body-md">Website forms &amp; social ads</span></label>
+          </div>
+        </fieldset>
+
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Tools currently used</span>
+          <input type="text" placeholder="e.g., PropSpace, Bitrix24, Excel, WhatsApp" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface">
+        </label>
+
+        <div class="grid grid-cols-2 gap-5">
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">How leads are assigned</span>
+            <select class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface">
+              <option>Manual assignment by manager</option>
+              <option>Round-robin / automated queue</option>
+              <option>First agent to claim in group chat</option>
+              <option>By community / property specialist</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">How agents track follow-ups</span>
+            <select class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface">
+              <option>CRM reminders</option>
+              <option>Personal phone notes / WhatsApp</option>
+              <option>Shared spreadsheets</option>
+              <option>Weekly manager check-ins</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <!-- STEP 3: Operational challenges -->
+      <div data-step="3" class="hidden flex flex-col gap-6">
+        <div class="flex flex-col gap-1.5 border-b border-light-outline-variant pb-4">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Operational challenges</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Where does friction slow your team down most?</p>
+        </div>
+
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Biggest operational frustrations</span>
+          <textarea rows="3" placeholder="Describe the bottlenecks that cost your team the most time or deals..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface"></textarea>
+        </label>
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Repetitive tasks</span>
+          <input type="text" placeholder="e.g., Qualifying duplicate portal leads, updating listing status" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface">
+        </label>
+        <div class="grid grid-cols-2 gap-5">
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Property management challenges</span>
+            <input type="text" placeholder="e.g., Keeping unit availability accurate" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Customer communication challenges</span>
+            <input type="text" placeholder="e.g., After-hours response delays" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface">
+          </label>
+        </div>
+      </div>
+
+      <!-- STEP 4: AI and automation readiness -->
+      <div data-step="4" class="hidden flex flex-col gap-6">
+        <div class="flex flex-col gap-1.5 border-b border-light-outline-variant pb-4">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">AI and automation readiness</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Understanding where AI feels genuinely helpful—and where you have reservations.</p>
+        </div>
+
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Current AI usage in your agency</span>
+          <select class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface">
+            <option>Not using AI yet</option>
+            <option>Occasional use for listing descriptions / emails</option>
+            <option>Testing chatbots or automated replies</option>
+            <option>Integrated across multiple workflows</option>
+          </select>
+        </label>
+
+        <fieldset class="flex flex-col gap-2.5">
+          <legend data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Areas where automation could help</legend>
+          <div class="grid grid-cols-2 gap-3 pt-1">
+            <label class="flex items-center gap-2.5 p-3 rounded border border-light-outline-variant"><input type="checkbox" class="rounded text-light-primary"><span data-design-text-token="body-md" class="font-body text-body-md">Initial enquiry triage</span></label>
+            <label class="flex items-center gap-2.5 p-3 rounded border border-light-outline-variant"><input type="checkbox" class="rounded text-light-primary"><span data-design-text-token="body-md" class="font-body text-body-md">Viewing scheduling &amp; reminders</span></label>
+            <label class="flex items-center gap-2.5 p-3 rounded border border-light-outline-variant"><input type="checkbox" class="rounded text-light-primary"><span data-design-text-token="body-md" class="font-body text-body-md">Follow-up drafting</span></label>
+            <label class="flex items-center gap-2.5 p-3 rounded border border-light-outline-variant"><input type="checkbox" class="rounded text-light-primary"><span data-design-text-token="body-md" class="font-body text-body-md">Manager operational summaries</span></label>
+          </div>
+        </fieldset>
+
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Concerns about AI adoption</span>
+          <textarea rows="3" placeholder="e.g., Tone with VIP clients, data privacy, accuracy of property details..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface"></textarea>
+        </label>
+      </div>
+
+      <!-- STEP 5: Participation -->
+      <div data-step="5" class="hidden flex flex-col gap-6">
+        <div class="flex flex-col gap-1.5 border-b border-light-outline-variant pb-4">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Participation &amp; consent</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Final details on staying involved or referring a colleague.</p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-5">
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Interest in product feedback</span>
+            <select class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface">
+              <option>Yes, open to a 15-minute call</option>
+              <option>Written feedback only</option>
+              <option>Not at this time</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Interest in founding beta access</span>
+            <select class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface">
+              <option>Yes, send beta details</option>
+              <option>Maybe later</option>
+              <option>No, research only</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="grid grid-cols-2 gap-5">
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Business email (optional)</span>
+            <input type="email" placeholder="name@agency.ae" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Refer a colleague (optional email)</span>
+            <input type="email" placeholder="colleague@agency.ae" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface">
+          </label>
+        </div>
+
+        <div class="flex flex-col gap-3 pt-2 border-t border-light-outline-variant">
+          <label class="flex items-start gap-3 cursor-pointer">
+            <input type="checkbox" id="research-consent" required class="mt-1 rounded text-light-primary">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">
+              <strong>Research participation consent (Required):</strong> I agree that RayneOps may analyse my anonymised responses to inform platform design.
+            </span>
+          </label>
+          <label class="flex items-start gap-3 cursor-pointer">
+            <input type="checkbox" class="mt-1 rounded text-light-primary">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+              <strong>Optional updates:</strong> I would like to receive updates regarding the Founding Beta programme and platform launch.
+            </span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Navigation Controls -->
+      <div id="form-controls" class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+        <button type="button" id="prev-btn" disabled data-component-id="button-secondary-disabled" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-2 px-5 py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface disabled:bg-light-surface-container disabled:text-light-on-surface-variant disabled:cursor-not-allowed hover:bg-light-surface-container-low transition-colors duration-state-change whitespace-nowrap shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Back</span>
+        </button>
+
+        <button type="button" id="next-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-2 px-6 py-3 rounded bg-light-primary text-light-on-primary hover:bg-deep-midnight-navy/90 transition-colors duration-state-change whitespace-nowrap shrink-0">
+          <span id="next-btn-label" data-design-text-token="label-lg" class="font-label text-label-lg">Continue to Step 2</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </button>
+      </div>
+    </form>
+
+    <!-- Completion Confirmation View -->
+    <section id="completion-view" class="hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-10 flex flex-col items-center text-center gap-5">
+      <div class="w-14 h-14 rounded-full bg-light-tertiary-container flex items-center justify-center text-light-on-tertiary-container">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">check_circle</span>
+      </div>
+      <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Thank you for contributing to the research.</h2>
+      <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose">
+        Your operational insights have been recorded. Usman and the RayneOps initiative will use this feedback to shape the platform ahead of the planned January 2027 launch.
+      </p>
+      <div class="flex items-center gap-4 pt-2">
+        <a href="../beta-application-desktop/BetaApplicationDesktop.html" class="inline-flex items-center gap-2 px-5 py-3 rounded bg-light-primary text-light-on-primary">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Apply for Founding Beta</span>
+        </a>
+        <a href="../landing-desktop/LandingDesktop.html" class="inline-flex items-center gap-2 px-5 py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Return Home</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var currentStep = 1;
+      var totalSteps = 5;
+      var titles = ['About Your Business', 'Current Operations', 'Operational Challenges', 'AI & Automation Readiness', 'Participation & Consent'];
+      var nextBtn = document.getElementById('next-btn');
+      var prevBtn = document.getElementById('prev-btn');
+      var nextLabel = document.getElementById('next-btn-label');
+      var counter = document.getElementById('step-counter');
+      var pct = document.getElementById('step-pct');
+      var errBox = document.getElementById('form-error');
+
+      function renderStep() {
+        for (var i = 1; i <= totalSteps; i++) {
+          var panel = document.querySelector('[data-step="' + i + '"]');
+          var bar = document.querySelector('[data-step-bar="' + i + '"]');
+          if (i === currentStep) {
+            panel.classList.remove('hidden');
+          } else {
+            panel.classList.add('hidden');
+          }
+          if (i <= currentStep) {
+            bar.classList.remove('bg-light-surface-container');
+            bar.classList.add('bg-light-primary');
+          } else {
+            bar.classList.add('bg-light-surface-container');
+            bar.classList.remove('bg-light-primary');
+          }
+        }
+        prevBtn.disabled = currentStep === 1;
+        counter.textContent = 'Step ' + currentStep + ' of ' + totalSteps + ' · ' + titles[currentStep - 1];
+        pct.textContent = (currentStep * 20) + '% Complete';
+        nextLabel.textContent = currentStep === totalSteps ? 'Submit Research Response' : 'Continue to Step ' + (currentStep + 1);
+        errBox.classList.add('hidden');
+      }
+
+      nextBtn.addEventListener('click', function () {
+        var activePanel = document.querySelector('[data-step="' + currentStep + '"]');
+        var requiredInputs = activePanel.querySelectorAll('[required]');
+        var valid = true;
+        requiredInputs.forEach(function (el) {
+          if (el.type === 'checkbox' ? !el.checked : !el.value.trim()) {
+            valid = false;
+          }
+        });
+        if (!valid) {
+          errBox.classList.remove('hidden');
+          return;
+        }
+        if (currentStep < totalSteps) {
+          currentStep++;
+          renderStep();
+        } else {
+          document.getElementById('research-form').classList.add('hidden');
+          document.getElementById('completion-view').classList.remove('hidden');
+        }
+      });
+
+      prevBtn.addEventListener('click', function () {
+        if (currentStep > 1) {
+          currentStep--;
+          renderStep();
+        }
+      });
+
+      document.getElementById('save-resume-btn').addEventListener('click', function () {
+        try {
+          localStorage.setItem('rayneops_research_step', String(currentStep));
+        } catch (e) {}
+        document.getElementById('save-banner').classList.remove('hidden');
+      });
+    })();
+  </script>
+
+
+</body></html>
