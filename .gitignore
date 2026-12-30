@@ -44,3 +44,11 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 !.env.example
+
+# Assembled from src and preserved sources
+/app/
+/integrated/
+/public/studio/
+/public/brand/
+/public/demos/
+/public/images/

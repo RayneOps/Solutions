@@ -10,7 +10,7 @@ test.describe("navigation", () => {
     for (const [label, path, heading] of [
       ["Solutions", "/solutions", "Six areas of AI automation, one way of working"],
       ["How we work", "/how-we-work", "Six stages, with a decision point after each"],
-      ["Demonstrations", "/demonstrations", "Working systems, shown as they are"],
+      ["Projects", "/demonstrations", "Projects and demonstrations"],
       ["About", "/about", "The AI automation services line of RayneOps"],
     ] as const) {
       await nav.getByRole("link", { name: label }).click();
@@ -23,7 +23,7 @@ test.describe("navigation", () => {
   test("homepage CTAs lead to the enquiry form and the solutions overview", async ({ page }) => {
     await page.goto("/");
     const hero = page.locator("section").first();
-    await hero.getByRole("link", { name: "Discuss your automation project" }).click();
+    await hero.getByRole("link", { name: "Discuss your project" }).click();
     await expect(page).toHaveURL("/contact");
     await page.goto("/");
     await hero.getByRole("link", { name: "Explore solutions" }).click();

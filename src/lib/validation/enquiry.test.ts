@@ -53,7 +53,7 @@ describe("enquirySchema", () => {
   });
 
   it("offers every service plus 'not sure', and budget includes the approved neutral options", () => {
-    expect(SERVICE_OPTIONS).toEqual([...SERVICE_SLUGS, "not-sure"]);
+    expect(SERVICE_OPTIONS).toEqual([...SERVICE_SLUGS, "website-development","hotel-receptionist","real-estate-sales-agent","business-operations-assistant","not-sure"]);
     expect(serviceOptionLabel("not-sure")).toBe("Not sure yet");
     const labels = BUDGET_OPTIONS.map((option) => option.label);
     expect(labels).toContain("Not sure yet");

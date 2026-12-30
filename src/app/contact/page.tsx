@@ -34,10 +34,10 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
         <div>
           <Eyebrow>Project enquiry</Eyebrow>
           <h1 className="balance-text mt-3 font-display text-4xl font-semibold tracking-tight text-fg sm:text-5xl">
-            Discuss your automation project
+            Discuss your project
           </h1>
           <p className="mt-6 text-lg leading-relaxed text-fg-muted">
-            Describe the process you want to improve. You do not need a specification, and there is no account to create.
+            Share a website brief, request an AI walkthrough or describe a process to improve. You do not need a specification, and there is no account to create.
           </p>
 
           <h2 className="mt-12 font-display text-lg font-semibold text-fg">What happens next</h2>

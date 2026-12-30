@@ -64,7 +64,8 @@ test.describe("demonstrations", () => {
     const entries = page.locator("ol > li").filter({ hasText: "Scenario:" });
     await expect(entries).toHaveCount(6);
     await expect(page.getByText("Available", { exact: true })).toHaveCount(0);
-    await expect(page.locator("img")).toHaveCount(0);
+    await expect(page.locator('img[src^="/previews/"]')).toHaveCount(12);
+    await expect(page.getByRole("heading",{name:"Explore the projects"})).toBeVisible();
   });
 
   test("each service page shows an accurate demonstration status", async ({ page }) => {

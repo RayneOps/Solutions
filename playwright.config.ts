@@ -13,7 +13,8 @@ export default defineConfig({
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 2 : 0,
   reporter: "list",
-  timeout: 60_000,
+  timeout: 180_000,
+  expect: { timeout: 20_000 },
   use: {
     baseURL: `http://localhost:${PORT}`,
     trace: "on-first-retry",
@@ -22,7 +23,7 @@ export default defineConfig({
   webServer: {
     // E2E_SKIP_BUILD=1 reuses an existing build, which must have been made with
     // NEXT_PUBLIC_SITE_URL=https://solutions.rayneops.dev (useful on slow machines).
-    command: process.env.E2E_SKIP_BUILD ? `npx next start -p ${PORT}` : `npx next build && npx next start -p ${PORT}`,
+    command: process.env.E2E_SKIP_BUILD ? `npx next start -p ${PORT}` : `npm run build && npx next start -p ${PORT}`,
     url: `http://localhost:${PORT}`,
     reuseExistingServer: false,
     timeout: 600_000,

@@ -4,7 +4,7 @@ export const PARENT_URL = "https://rayneops.dev";
 export const PARENT_TAGLINE = "Engineering intelligent systems. Building what comes next.";
 export const BUSINESS_LINE = "RayneOps AI Automation Services";
 export const SITE_DESCRIPTION =
-  "RayneOps AI Automation Services designs, builds and hands over practical AI workflows, agents and system integrations, with human approval where it matters.";
+  "RayneOps designs intelligent business systems, AI automation and premium websites with human oversight where it matters.";
 export const DIRECT_EMAIL = "rayneops.hq@gmail.com";
 export const SOURCE_HOST = "solutions.rayneops.dev";
 export const SOURCE_TAG = "RAYNEOPS_SOLUTIONS";

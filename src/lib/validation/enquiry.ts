@@ -3,11 +3,13 @@ import { z } from "zod";
 import { SERVICE_SLUGS, services, type ServiceSlug } from "@/lib/data/services";
 
 export const NOT_SURE = "not-sure" as const;
-export const SERVICE_OPTIONS = [...SERVICE_SLUGS, NOT_SURE] as const;
+const additional={"website-development":"Website design and development","hotel-receptionist":"AI Hotel Receptionist","real-estate-sales-agent":"AI Real Estate Sales Agent","business-operations-assistant":"AI Business Operations Assistant"} as const;
+export const SERVICE_OPTIONS = [...SERVICE_SLUGS, ...Object.keys(additional) as (keyof typeof additional)[], NOT_SURE] as const;
 export type ServiceOption = (typeof SERVICE_OPTIONS)[number];
 
 export function serviceOptionLabel(option: ServiceOption): string {
   if (option === NOT_SURE) return "Not sure yet";
+  if(option in additional)return additional[option as keyof typeof additional];
   return services.find((service) => service.slug === option)?.name ?? option;
 }
 

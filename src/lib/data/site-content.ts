@@ -9,11 +9,11 @@ export interface NavLink {
 export const primaryNav: NavLink[] = [
   { label: "Solutions", href: "/solutions" },
   { label: "How we work", href: "/how-we-work" },
-  { label: "Demonstrations", href: "/demonstrations" },
+  { label: "Projects", href: "/demonstrations" },
   { label: "About", href: "/about" },
 ];
 
-export const PRIMARY_CTA = { label: "Discuss your automation project", href: "/contact" } as const;
+export const PRIMARY_CTA = { label: "Discuss your project", href: "/contact" } as const;
 
 export const footerNav: { heading: string; links: NavLink[] }[] = [
   {
@@ -32,7 +32,7 @@ export const footerNav: { heading: string; links: NavLink[] }[] = [
     heading: "Working with us",
     links: [
       { label: "How we work", href: "/how-we-work" },
-      { label: "Demonstrations", href: "/demonstrations" },
+      { label: "Projects", href: "/demonstrations" },
       { label: "About", href: "/about" },
       { label: "Project enquiry", href: "/contact" },
     ],
@@ -157,6 +157,6 @@ export const generalFaq = [
   },
   {
     question: "Can we see a demonstration?",
-    answer: "Demonstrations are being prepared and will be published on the demonstrations page once they show working systems. Until then, we are happy to walk through a relevant workflow with you.",
+    answer: "Website projects are available in the project directory. We publish automation recordings once they show working systems. Until then, we are happy to walk through a relevant workflow with you.",
   },
 ];

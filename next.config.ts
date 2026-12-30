@@ -19,6 +19,11 @@ const CONTENT_SECURITY_POLICY = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  experimental: { globalNotFound: true },
+  images: {qualities:[75,85],formats:["image/avif","image/webp"]},
+  async redirects() {
+    return [{source:"/work", destination:"/premium/work", permanent:false}];
+  },
   async headers() {
     return [
       {

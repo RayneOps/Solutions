@@ -1,3 +1,4 @@
+import {Offering} from "@/components/offering";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -34,6 +35,7 @@ export default function SolutionsPage() {
           />
         </div>
       </section>
+<Offering/>
 
       <section aria-labelledby="catalog-heading" className="border-b border-border">
         <div className="container-page py-14 sm:py-20">

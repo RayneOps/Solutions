@@ -83,7 +83,18 @@ export function EnquiryForm({ initialService }: { initialService?: ServiceOption
 
   useEffect(() => {
     startedAt.current = Date.now();
-  }, []);
+    if(initialService !== "website-development") return;
+    try {
+      const brief=sessionStorage.getItem("rayne-brief");
+      if(!brief)return;
+      sessionStorage.removeItem("rayne-brief");
+      const fields=JSON.parse(brief);
+      for(const key of ["name","email","organization","problem"]){
+        const field=formRef.current?.elements.namedItem(key);
+        if((field instanceof HTMLInputElement || field instanceof HTMLTextAreaElement) && !field.value && typeof fields[key]==="string")field.value=fields[key];
+      }
+    } catch { /* Storage is optional. Manual entry remains available. */ }
+  }, [initialService]);
 
   useEffect(() => {
     if (status.kind === "success" || status.kind === "error") resultRef.current?.focus();
@@ -268,7 +279,7 @@ export function EnquiryForm({ initialService }: { initialService?: ServiceOption
       <Field
         id={id("problem")}
         label="What would you like to improve?"
-        hint="Describe the process, what happens today, and what a better outcome would look like. Please do not include passwords or confidential data."
+        hint="Describe your project, the walkthrough you need or the outcome you want. Please do not include passwords or confidential data."
         error={errors.problem}
       >
         <textarea

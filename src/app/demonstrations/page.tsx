@@ -1,3 +1,6 @@
+import {directory} from "@/lib/directory";
+import {Portfolio} from "@/components/portfolio";
+export const dynamic="force-dynamic";
 import type { Metadata } from "next";
 
 import { DemoFeature, DemoLedger, DemosPendingNotice } from "@/components/demos/demo-showcase";
@@ -8,9 +11,9 @@ import { upcomingDemos, watchableDemos } from "@/lib/demos/demonstrations";
 import { buildPageMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Demonstrations",
+  title: "Projects and demonstrations",
   description:
-    "Recorded demonstrations of RayneOps automation workflows. Demonstrations are published only once they show a working system.",
+    "Explore RayneOps websites, research and automation workflows. Demonstrations are published only once they show a working system.",
   path: "/demonstrations",
 });
 
@@ -21,7 +24,7 @@ const STANDARDS = [
   "Lists the technologies actually used",
 ];
 
-export default function DemonstrationsPage() {
+export default async function DemonstrationsPage() {
   const available = watchableDemos();
   const upcoming = upcomingDemos();
 
@@ -34,11 +37,11 @@ export default function DemonstrationsPage() {
           <SectionHeading
             level={1}
             eyebrow="Demonstrations"
-            title="Working systems, shown as they are"
-            description="Each service area will have a recorded demonstration of a representative workflow. We publish one only when it shows a working system."
+            title="Projects and demonstrations"
+            description="Explore the websites in your browser. The concept brands and their listings are illustrative."
           />
           <div className="rounded-xl border border-border bg-surface p-6">
-            <h2 className="font-display text-base font-semibold text-fg">Every published demonstration is</h2>
+            <h2 className="font-display text-base font-semibold text-fg">Our automation recording standards</h2>
             <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm text-fg-muted">
               {STANDARDS.map((item) => (
                 <li key={item}>{item}</li>
@@ -47,6 +50,7 @@ export default function DemonstrationsPage() {
           </div>
         </div>
       </section>
+<Portfolio items={await directory()}/>
 
       {available.length ? (
         <section className="border-b border-border" aria-labelledby="available-heading">

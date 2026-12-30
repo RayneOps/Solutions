@@ -1,3 +1,7 @@
+import {Offering} from "@/components/offering";
+import {directory} from "@/lib/directory";
+import {Portfolio} from "@/components/portfolio";
+export const dynamic="force-dynamic";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -20,17 +24,17 @@ import { faqSchema, serviceCatalogSchema } from "@/lib/seo/schema";
 
 export const metadata: Metadata = {
   ...buildPageMetadata({
-    title: "AI Automation Services",
+    title: "AI automation and web design",
     description:
-      "RayneOps designs and builds practical AI workflows, agents and system integrations, scoped one process at a time and tested on real examples, with human approval where it matters.",
+      "Explore intelligent business systems, AI applications in development, automation services and premium web design from RayneOps.",
     path: "/",
   }),
-  title: { absolute: "RayneOps Solutions — AI Automation Services" },
+  title: { absolute: "RayneOps Solutions — AI automation and web design" },
 };
 
 const EXAMPLE_SLUGS = ["customer-enquiry-automation", "document-knowledge-automation"] as const;
 
-export default function HomePage() {
+export default async function HomePage() {
   const examples = EXAMPLE_SLUGS.map((slug) => getService(slug)!);
   const available = watchableDemos();
 
@@ -46,15 +50,15 @@ export default function HomePage() {
           <div>
             <Eyebrow>{BUSINESS_LINE}</Eyebrow>
             <h1 className="balance-text mt-5 font-display text-4xl font-semibold leading-[1.08] tracking-tight text-fg sm:text-5xl lg:text-[3.5rem]">
-              AI automation built around how your business actually runs.
+              Intelligent systems and websites built around your business.
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-fg-muted">
-              We design, build and hand over AI workflows, agents and integrations. One process at a time, tested on real examples,
+              We design premium websites and build AI workflows, agents and integrations. One process at a time, tested on real examples,
               with a person approving the steps that matter.
             </p>
             <div className="mt-9 flex flex-wrap gap-4">
               <ButtonLink href="/contact" size="lg">
-                Discuss your automation project
+                Discuss your project
                 <ArrowRight className="h-4 w-4" />
               </ButtonLink>
               <ButtonLink href="/solutions" variant="secondary" size="lg">
@@ -79,6 +83,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+<Offering/><Portfolio selected items={await directory()}/>
 
       {/* Problems */}
       <section className="border-b border-border" aria-labelledby="problems-heading">
@@ -249,7 +254,7 @@ export default function HomePage() {
       <CtaBand
         title="Tell us which process takes the most time"
         description="A short description is enough to start. We will tell you honestly whether automation fits, and what a sensible first step would involve."
-        primary={{ label: "Discuss your automation project", href: "/contact" }}
+        primary={{ label: "Discuss your project", href: "/contact" }}
         secondary={{ label: "Explore solutions", href: "/solutions" }}
       />
     </>
